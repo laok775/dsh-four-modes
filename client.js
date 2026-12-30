@@ -297,9 +297,13 @@ window.__ModuleLoader__.load({
         background: transparent; color: inherit; text-align: left; cursor: pointer;
         font-size: 13px;
       }
-      .dshfm-item:hover:not(:disabled) { background: var(--dsw-alias-bg-secondary, #f5f5f5); }
+      .dshfm-item:hover:not(:disabled) {
+        background: var(--dsw-alias-interactive-bg-hover, color-mix(in srgb, currentColor 8%, transparent));
+      }
       .dshfm-item:disabled { cursor: default; opacity: 0.55; }
-      .dshfm-item[data-active="true"] { background: var(--dsw-alias-state-business-tertiary, #eef4ff); }
+      .dshfm-item[data-active="true"] {
+        background: var(--dsw-alias-state-business-tertiary, color-mix(in srgb, var(--dsw-alias-state-business-primary, #1677ff) 12%, transparent));
+      }
       .dshfm-item-glyph { flex: none; width: 16px; text-align: center; opacity: 0.85; }
       .dshfm-item-main { flex: 1 1 auto; min-width: 0; }
       .dshfm-item-name { font-weight: 600; }
